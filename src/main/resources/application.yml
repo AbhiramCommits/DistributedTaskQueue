@@ -27,6 +27,9 @@ spring:
         dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
 
+api:
+  key: ${API_KEY:taskqueue-secret-key}
+
 server:
   port: 8080
 
