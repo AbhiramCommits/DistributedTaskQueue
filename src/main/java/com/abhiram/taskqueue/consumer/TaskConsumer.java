@@ -83,7 +83,7 @@ public class TaskConsumer {
         }
     }
 
-    private boolean simulateWork() {
+    boolean simulateWork() {
         try {
             long sleepMs = ThreadLocalRandom.current().nextLong(200, 801);
             Thread.sleep(sleepMs);
